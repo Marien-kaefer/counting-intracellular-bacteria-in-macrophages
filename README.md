@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/1344948332.svg)](https://doi.org/10.5281/zenodo.22083384) 
+
 # Counting Intracellular Bacteria in Macrophages (Fiji Macro)
 
 A Fiji (ImageJ) macro that counts the number of segmented bacteria located within each segmented host cell across a batch of multi-channel microscopy images. Cell boundaries are taken from pre-computed Cellpose instance masks; bacteria are detected directly in the macro using the StarDist plugin.
