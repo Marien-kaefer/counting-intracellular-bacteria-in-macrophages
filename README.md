@@ -60,7 +60,7 @@ For each processed image, three files are written to the output directory:
 
 ## License
 
-BSD 2-Clause License. See the license header within the macro file for full terms.
+BSD 2-Clause License. See the license header within the macro file for full terms or the link in the "About" section on the repository on the top right.
 
 ## Author
 
