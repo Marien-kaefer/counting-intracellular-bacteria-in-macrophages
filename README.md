@@ -1,4 +1,4 @@
-# Bacteria-per-Cell Counter (Fiji Macro)
+# Counting Intracellular Bacteria in Macrophages (Fiji Macro)
 
 A Fiji (ImageJ) macro that counts the number of segmented bacteria located within each segmented host cell across a batch of multi-channel microscopy images. Cell boundaries are taken from pre-computed Cellpose instance masks; bacteria are detected directly in the macro using the StarDist plugin.
 
@@ -13,7 +13,7 @@ For every image in the input folder (and its subfolders) matching the specified 
 3. For each cell ROI, counts the number of distinct bacteria label IDs falling within that ROI.
 4. Writes a per-cell results table (`*_bacteria_count_results.csv`) with columns `Cell ID` and `Bacteria Count`.
 
-Processing runs recursively through the chosen input directory, resetting Fiji ("Fresh Start") before each file to avoid cross-contamination between images.
+Processing runs recursively through the chosen input directory, resetting Fiji ("Fresh Start") before each file to avoid carrying data over between images.
 
 ## Requirements
 
@@ -70,3 +70,5 @@ Marie Held, Liverpool Centre for Cell Imaging (CCI), University of Liverpool
 ## Citation
 
 If you use this macro, please cite the associated publication and/or this repository's archived DOI (to be added upon publication).
+
+The preprint can be found [here](https://www.biorxiv.org/content/10.64898/2026.01.28.702237v1). 
